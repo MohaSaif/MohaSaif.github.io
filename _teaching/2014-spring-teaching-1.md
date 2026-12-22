@@ -6,17 +6,19 @@ permalink: /teaching/
 author_profile: true
 ---
 
-### Toronto Metropolitan University (TMU)
+## Toronto Metropolitan University (TMU)
 
-* MTE501 (Fall 2025): Signals and Systems
-* ELE888/EE8209 (Winter 2026): Intelligent Systems
+* **MTE501:** Signals and Systems (F2025)
+* **ELE888/MTE888/EE8209:** Intelligent Systems (W2026, W2027)
+* **EE8230:** Machine Learning for Engineers (F2026)
+* **ELE632:** Signals and Systems II (W2027)
 
-### University of Toronto (U of T)
+## University of Toronto (U of T)
 
-* ECE311: Introduction to Control Systems
-* ECE316: Communication Systems
-* ECE363: Communication Systems
+* **ECE311:** Introduction to Control Systems
+* **ECE316:** Communication Systems
+* **ECE363:** Communication Systems
 
-### University of British Columbia (UBC)
+## University of British Columbia (UBC)
 
-* ENG461: Digital Communications
+* **ENG 461:** Digital Communications
