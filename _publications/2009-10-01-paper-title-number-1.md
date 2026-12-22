@@ -73,7 +73,7 @@ author_profile: true
 <li value="2">M. Saif, S. Sorour, and  J. Hossain, "Cloud offloading with QoS provisioning using cross-layer network coding,"   IEEE Globecom’18, Abu Dhabi, UAE, 2018, pp. 1-6.</li>
 <li value="1">M. Saif, A. Douik, and S. Sorour, "Rate aware network codes for coordinated multi base-station networks,''   2016 IEEE International Conference on Communications, Kuala Lumpur, 2016, pp. 1-7.</li>
  
-</ol>	
+ 
   
 
 
