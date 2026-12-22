@@ -8,20 +8,22 @@ author_profile: true
 
 ### Submitted:
 <ol>
-  <li value="7">M. Saif,  "Joint Movable Antenna Positioning and RIS Partitioning for Sum-Rate Maximization," 2027 IEEE GLOBECOM Workshop,  2026. <a href="https://arxiv.org/pdf/2606.11519" target="_blank">[arXiv]</a></li>
-  <li value="6">Z. Shahhaidari, M. Javad-Kalbasi, M. Saif, and  S. Valaee,  "Q-Learning Based Broad Beamforming for Unipolarized RIS with Planar Arrays," ICASSP 2026.</li>
-  <li value="5">M. Saif and  S. Valaee,  "Maximizing Connectivity of Uplink RIS-Assisted UAV Networks," 2027 IEEE Globecom. <a href="https://arxiv.org/pdf/2606.11523" target="_blank">[arXiv]</a> </li>
-  <li value="4">H. Mokhtarzadeh, M. Saif, .J. Hossain, and J. Cheng, "Adaptive Smart Helper Placement in F-RANs Using Spatio-Temporal User Density Prediction," IEEE Trans. on Vehicular Technology, second round, 2026.</li>
-  <li value="3">Hasabelnaby, M. Obeed, M. Saif, A. Chaaban, J. Hossain, “From Centralized RAN to Open RAN: A Survey on the Evolution of Distributed Antenna Systems,” IEEE Open J. Commun. Soc., 2026.</li>
-  <li value="2">M. Saif and S. Valaee,  "RIS partitioning and user clustering for resilient non-orthogonal multiple access UAV networks,"   IEEE Trans. on Wireless Commun., Major revision, 2025. <a href="https://arxiv.org/pdf/2505.00658" target="_blank">[arXiv]</a> </li>
+<li value="8"> Farhan Bishe, Hue Chen, Mohammed Saif, Henk Wymeersch, Shahrokh Valaee, "Frequency band selection for distributed sensing systems using deep reinforcement learning", submitted to 2027 23rd Annual IEEE International Conference on Sensing, Communication, and Networking (SECON). </li>
+ <li value="7"> M. Saif,  "RIS-aided network connectivity maximization for uplink UAV networks via interference nulling",   submitted to ICC 2027 - IEEE International Conference on Communications,  2026.</li>
+  <li value="6"> Adnan Hamida, M. Saif, and  Shahrokh Valaee,  "Convolved thinned antenna arrays", submitted to IEEE Trans. on Signal Processing, 2026.</li>
+  <li value="5"> M. Saif,  "Movable antenna and RIS-UAV assisted wireless networks: Multi-scale spatial reconfiguration",  submitted to IEEE Wireless Communications Letter, 2026, Minor Revision.</li>
+  <li value="4">Z. Shahhaidari, M. Javad-Kalbasi, M. Saif, and  S. Valaee,  "Q-Learning Based Broad Beamforming for Unipolarized RIS with Planar Arrays," ICASSP 2026.</li>
+  <li value="3">H. Mokhtarzadeh, M. Saif, .J. Hossain, and J. Cheng, "Adaptive Smart Helper Placement in F-RANs Using Spatio-Temporal User Density Prediction," IEEE Trans. on Vehicular Technology, second round, 2026.</li>
+  <li value="2">Hasabelnaby, M. Obeed, M. Saif, A. Chaaban, J. Hossain, “From Centralized RAN to Open RAN: A Survey on the Evolution of Distributed Antenna Systems,” IEEE Open J. Commun. Soc., 2026.</li>
   <li value="1">M. Ammous, M. Saif, and S. Valaee, "RIS-aided cooperative positioning using device-to-device communications",   IEEE Trans. on Commun., Second round, 2024.</li>
 </ol>
 
 ### Journals:
 <ol>
-<li value="24">M. Javad-Kalbasi, M. Saif, Vasileios G. Ataloglou, Kypros M. Kossifos, Marco A. Antoniades, George V. Eleftheriades, and S. Valaee, "Broad and Spectral-Efficient Beamforming for Uni-Polarized Reconfigurable Intelligent Surfaces," IEEE Trans. on Antennas and Propagation, 2026.</li>  
- <li value="23">M. Saif, M. Javad-Kalbasi, and S. Valaee, "RIS Narrow Beamwidth and Link Selection for Improving Connectivity of Multi-RIS-Assisted D2D Networks," IEEE Internet of Things Journal, vol. 13, no. 2, pp. 1798-1815, 15 Jan.15, 2026.</li>
- <li value="22">A. Hamida, M. Saif, Jun Li, and S. Valaee, "Target Localization Performance of Binary Optimized Antenna Placement Using Mutual Coherence Minimization," IEEE Trans. on Antennas and Propagation, vol. 73, no. 12, pp. 10264-10277, Dec. 2025.</li>
+<li value="25">M. Saif and S. Valaee,  "RIS partitioning and user clustering for resilient non-orthogonal multiple access UAV networks,"   IEEE Trans. on Wireless Commun., vol. 25, pp. 25290-25304, 2026. </li>
+<li value="24">M. Javad-Kalbasi, M. Saif, Vasileios G. Ataloglou, Kypros M. Kossifos, Marco A. Antoniades, George V. Eleftheriades, and S. Valaee, "Broad and spectral-efficient beamforming for uni-polarized reconfigurable intelligent surfaces," IEEE Trans. on Antennas and Propagation, vol. 74, no. 8, pp. 7632-7647, Aug. 2026.</li>  
+ <li value="23">M. Saif, M. Javad-Kalbasi, and S. Valaee, "RIS narrow beamwidth and link selection for improving connectivity of multi-RIS-assisted D2D networks," IEEE Internet of Things Journal, vol. 13, no. 2, pp. 1798-1815, 15 Jan.15, 2026.</li>
+ <li value="22">A. Hamida, M. Saif, Jun Li, and S. Valaee, "Target localization performance of binary optimized antenna placement using mutual coherence minimization," IEEE Trans. on Antennas and Propagation, vol. 73, no. 12, pp. 10264-10277, Dec. 2025.</li>
 <li value="21">H. Mokhtarzadeh, M. Saif, J. Hossain, and J. Cheng,,  "Optimizing smart helper placement for enhanced cache efficiency in F-RANs,"   IEEE Commun. Letters, vol. 29, no. 8, pp. 1909-1913, Aug. 2025.</li>
  <li value="20">M. Saif and S.  Valaee,  "RIS alignment via virtual partitioning for resilient multi-RIS-assisted UAV communications'',   IEEE Trans. on Commun., vol. 73, no. 8, pp. 6764-6779, Aug. 2025.</li>	
  <li value="19">H. Mokhtarzadeh, M. Saif, J. Hossain, and J. Cheng,  "Smart helpers-aided F-RANs: Improving delay and reducing fronthaul load,"   IEEE Trans. on Commun., vol. 73, no. 8, pp. 6095-6108, Aug. 2025.</li>
@@ -49,6 +51,8 @@ author_profile: true
 	 
 ### Conferences: 
 <ol>
+<li value="21">M. Saif and  S. Valaee,  "Maximizing Connectivity of Uplink RIS-Assisted UAV Networks," IEEE VTCSpring2027, accepted <a href="https://arxiv.org/pdf/2606.11523" target="_blank">[arXiv]</a> </li>
+<li value="20">M. Saif,  "Joint Movable Antenna Positioning and RIS Partitioning for Sum-Rate Maximization," 2027 IEEE GLOBECOM Workshop,  accepted, 2026.
 <li value="19">M. Saif, A. Hamida, and  S. Valaee,  "Reconfigurable intelligent surface sub-array design for D2D interference channel," ICC 2026 - IEEE International Conference on Communications, accepted, 2026.</li>
 <li value="18">M. Saif and  S. Valaee,  "RIS Partitioning and Link Selection for Maximizing Connectivity of NOMA UAV Networks," 2025 IEEE Middle East Conference on Communications and Networking (MECOM)*, Cairo, Egypt, 2025, pp. 1-6. </li> 
 <li value="17"> A.n Hamida, M. Saif, Jun Li, and  S. Valaee,  "Convolved thinned antenna arrays for close target separation," 2025 IEEE 26th International Workshop on Signal Processing and Artificial Intelligence for Wireless Communications (SPAWC), Surrey, United Kingdom, 2025, pp. 1-5.</li>
