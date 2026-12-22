@@ -7,10 +7,10 @@ author_profile: true
 
 
 ### Professional Memberships
-* IEEE Member
+* IEEE Senior Member
 * IEEE ComSoc Member
-* NSERC CPRA (Committee Member, 2023-present)
-* NSERC CGRS D (Committee Member, 2023-present)
+* NSERC CPRA (Committee Member, 2023-2026)
+* NSERC CGRS D (Committee Member, 2023-2026)
 
 ### Reviewer for Journals
 * IEEE Journal on Selected Areas in Communications
