@@ -9,8 +9,8 @@ author_profile: true
 * Mohammed Saif
 
 ### Graduate Students
-* Ozair Khan, MENG student, September 2026 - Present
-* Jenita John, MENG student, September 2026 - Present
+* Ozair Khan, MEng student, September 2026 - Present
+* Jenita John, MEng student, September 2026 - Present
 ### Undergraduate Students
 * Mohammad Ghadi, April 2026 - Present
-* Haoyun Zhao, High School Student, May 2026 - September 2026
+* Haoyun Zhao, high school student, May 2026 - September 2026
